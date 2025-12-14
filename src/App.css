@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.theme-container {
+    width: 100%;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+.theme-container.light {
+    background-color: white;
+    color: black;
+}
+
+.theme-container.dark {
+    background-color: black;
+    color: white;
+}
+
+.btn-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+   transition: all 0.3s ease; 
+}
+
+#light {
+    background-color: rgb(236, 232, 232);
+    color: black;
+}
+
+#light:hover {
+    background-color: rgb(215, 211, 211);
+
+}
+
+#dark {
+    background-color: #222222;
+    color: white;
+}
+
+#dark:hover {
+    background-color: rgb(41, 41, 41);
+}
