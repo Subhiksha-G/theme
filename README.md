@@ -1,16 +1,142 @@
-# React + Vite
+# Theme-Toggle
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and modern **React + Vite** themed website with a blue-based UI. This project focuses on responsive design, reusable components, and a simple layout suitable for portfolio or landing-page use.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 [https://theme-blue-one.vercel.app/](https://theme-blue-one.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 About the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Theme-Toggle** is a frontend project built using g ****React** and **Vite****. The goal of this project is to practice modern React structure, styling with CSS, and fast development using Vite. It can be extended into a full portfolio or business landing page.
+
+---
+
+## 🛠 Tech Stack
+
+* React.js
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+
+---
+
+## ✨ Features
+
+* Responsive UI design
+* Clean blue-themed layout
+* Fast performance with Vite
+* Reusable React components
+* Beginner-friendly project structure
+
+---
+
+## 📁 Project Structure
+
+```
+Theme/
+
+├── public/               # Static assets
+                          
+├── src/
+
+│   ├── App.jsx           # Main React component
+
+│   ├── App.css           # Application styles
+
+│   └── main.jsx          # React entry point
+
+├── .gitignore
+
+├── index.html            # Root HTML file
+
+├── package.json          # Dependencies & scripts
+
+├── package-lock.json
+
+├── vite.config.js        # Vite configuration
+
+└── README.md             # Project documentation
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/your-username/Theme-Toggle.git
+   ```
+
+2. **Navigate to the project folder**
+
+   ```bash
+   cd Theme-Toggle
+   ```
+
+3. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+4. **Run the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open your browser and visit:
+
+   ```
+   http://localhost:5173
+   ```
+
+---
+
+## 📦 Available Scripts
+
+| Command       | Description              |
+| ------------- | ------------------------ |
+| `npm install` | Install dependencies     |
+| `npm run dev` | Start development server |
+
+---
+
+## 📘 Learnings
+
+* Setting up React with Vite
+* Component-based UI development
+* Styling React apps using CSS
+* Understanding modern frontend project structure
+
+---
+
+## 🚀 Future Enhancements
+
+* Add more sections and pages
+* Improve animations and UI effects
+* Convert to a full portfolio website
+* Enhance theme transition with smoother animations
+
+---
+
+## 👤 Author
+
+**Subhiksha G**
+
+
+Frontend Developer
+
+
+[Email]([subhikshavkl@gmail.com](mailto:subhikshavkl@gmail.com)) | [LinkedIn]([https://linkedin.com/in/subhiksha-g](https://linkedin.com/in/subhiksha-g))
+
+---
+
+⭐ If you like this project, feel free to give it a star!
