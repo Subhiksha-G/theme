@@ -135,7 +135,7 @@ Theme/
 Frontend Developer
 
 
-[Email]([subhikshavkl@gmail.com](mailto:subhikshavkl@gmail.com)) | [LinkedIn]([https://linkedin.com/in/subhiksha-g](https://linkedin.com/in/subhiksha-g))
+[Email](subhikshavkl@gmail.com) | [LinkedIn](https://linkedin.com/in/subhiksha-g)
 
 ---
 
